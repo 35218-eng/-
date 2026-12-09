@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>เว็บไซต์ส่วนตัวของอภิญญา</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: aliceblue;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, hotpink, #ff9acb);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header i {
+    font-size: 40px;
+}
+
+.container {
+    display: flex;
+    min-height: 75vh;
+}
+
+nav {
+    width: 220px;
+    background: #ffd6e8;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+nav h2 {
+    text-align: center;
+    color: #e84393;
+}
+
+nav button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: #e84393;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: hotpink;
+    color: white;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+}
+
+.page {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.page.active {
+    display: block;
+}
+
+h1 {
+    color: #e84393;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    max-width: 90%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid pink;
+    box-shadow: 0 5px 15px #ddd;
+}
+
+.contact-item {
+    font-size: 18px;
+    margin: 25px;
+}
+
+footer {
+    background: hotpink;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width:600px) {
+    .container {
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<i class="fa-solid fa-heart"></i>
+<h1 style="color:white">เว็บไซต์ส่วนตัวของอภิญญา</h1>
+<p>ยินดีต้อนรับเข้าสู่เว็บไซต์ของฉัน</p>
+</header>
+
+<div class="container">
+
+<nav>
+<h2><i class="fa-solid fa-bars"></i> เมนู</h2>
+
+<button onclick="showPage('home')">
+<i class="fa-solid fa-house"></i> หน้าแรก
+</button>
+
+<button onclick="showPage('about')">
+<i class="fa-solid fa-user"></i> เกี่ยวกับเรา
+</button>
+
+<button onclick="showPage('contact')">
+<i class="fa-solid fa-address-book"></i> ติดต่อเรา
+</button>
+
+<button onclick="showPage('lesson')">
+<i class="fa-solid fa-book"></i> บทเรียน
+</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+
+<h1><i class="fa-solid fa-house"></i> หน้าแรก</h1>
+
+<p>ยินดีต้อนรับเข้าสู่เว็บไซต์ส่วนตัวของฉัน</p>
+
+<p>เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำประวัติส่วนตัวและข้อมูลต่าง ๆ</p>
+
+<img class="profile-img"
+src="https://scontent.fbkk12-3.fna.fbcdn.net/v/t39.30808-6/751335827_1573441127454132_3374874131539330932_n.jpg?stp=dst-jpg_tt6&cstp=mx960x957&ctp=s960x957&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=0GCHQwb86_8Q7kNvwHX7mex&_nc_zt=23&_nc_ht=scontent.fbkk12-3.fna&_nc_gid=Q_HEzyjoINAg2QJ0IDgTrw&_nc_ss=7b3a8&oh=00_AQWIG2YSPEVKEeuOYSYpwuCpfQqVrBDXlrdyAr0fft15yA&oe=6B1C9239"
+alt="รูปผู้จัดทำ">
+
+</section>
+
+<section id="about" class="page">
+
+<h1><i class="fa-solid fa-user"></i> เกี่ยวกับเรา</h1>
+
+<img class="profile-img"
+src="https://scontent.fbkk12-3.fna.fbcdn.net/v/t39.30808-6/751335827_1573441127454132_3374874131539330932_n.jpg?stp=dst-jpg_tt6&cstp=mx960x957&ctp=s960x957&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=0GCHQwb86_8Q7kNvwHX7mex&_nc_zt=23&_nc_ht=scontent.fbkk12-3.fna&_nc_gid=Q_HEzyjoINAg2QJ0IDgTrw&_nc_ss=7b3a8&oh=00_AQWIG2YSPEVKEeuOYSYpwuCpfQqVrBDXlrdyAr0fft15yA&oe=6B1C9239"
+alt="รูปอภิญญา">
+
+<h2>อภิญญา แย้มดวง</h2>
+
+<p><i class="fa-solid fa-heart"></i> ชื่อเล่น ฟ้า</p>
+
+<p><i class="fa-solid fa-calendar"></i> เกิดวันที่ 17/11/2549</p>
+
+<p><i class="fa-solid fa-graduation-cap"></i>
+มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</p>
+
+</section>
+
+<section id="contact" class="page">
+
+<h1><i class="fa-solid fa-address-book"></i> ติดต่อเรา</h1>
+
+<p class="contact-item">
+<i class="fa-solid fa-phone" style="color:green"></i>
+เบอร์โทร 080-104-3923
+</p>
+
+<p class="contact-item">
+<i class="fa-brands fa-instagram" style="color:#E1306C"></i>
+Instagram: _fahapinya
+</p>
+
+<p class="contact-item">
+<i class="fa-brands fa-facebook" style="color:blue"></i>
+Facebook: ฟ้า อภิญญา
+</p>
+
+<p class="contact-item">
+<i class="fa-brands fa-line" style="color:#06C755"></i>
+Line ID: 0991572741
+</p>
+
+</section>
+
+<section id="lesson" class="page">
+
+<h1><i class="fa-solid fa-book"></i> บทเรียน</h1>
+
+<p>HTML เป็นภาษาที่ใช้สร้างโครงสร้างเว็บไซต์</p>
+
+<p>HTML สามารถแสดงข้อความ รูปภาพ ลิงก์ และเนื้อหาต่าง ๆ</p>
+
+<p>การใช้ HTML ช่วยให้เราสามารถออกแบบและสร้างเว็บไซต์ได้</p>
+
+<i class="fa-solid fa-graduation-cap"
+style="font-size:60px;color:hotpink"></i>
+
+<h2>Learning HTML</h2>
+
+</section>
+
+</main>
+</div>
+
+<footer>
+<i class="fa-solid fa-heart"></i>
+<p>เว็บไซต์จัดทำเพื่อการศึกษา</p>
+<p>อภิญญา แย้มดวง</p>
+</footer>
+
+<script>
+function showPage(pageId) {
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
